@@ -1,0 +1,13 @@
+interface:
+  display_name: GPT 统筹模式
+  short_description: GPT 统筹多个执行模型，拆解任务、控制队列、跟进纠偏并独立验收
+  default_prompt: 用 $gpt-orchestrator 统筹这项工作，持续跟进到验收。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
