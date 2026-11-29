@@ -1,0 +1,13 @@
+{
+  "task_id": "bridge-smoke-v1",
+  "attempt": 1,
+  "base_branch": "main",
+  "goal": "Compute 317 * 43 - 29 independently. Save the integer answer and a new six-digit receipt string in the authorized JSON file. Reply with answer, receipt and pushed commit SHA.",
+  "allowed_write_paths": [
+    "examples/bridge-smoke.json"
+  ],
+  "acceptance": [
+    "Artifact JSON must have fields answer (integer) and receipt (six ASCII digits as a string).",
+    "Push the artifact and attempt result.json to the job branch. Preserve main."
+  ]
+}

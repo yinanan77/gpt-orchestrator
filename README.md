@@ -2,6 +2,10 @@
 
 让 GPT 做主控，把制作工作交给已有的执行模型。适合需要拆分、持续跟进、返工和独立验收的任务。执行端可以是宿主提供的子代理、Minis 中已配置的模型，或你自己的 Gemini 桥接。
 
+## 第一次连接 Gemini
+
+打开 **[GPT → Gemini 桥接部署教程](skills/gpt-orchestrator/GEMINI.md)**，从创建自己的任务仓库开始，按步骤完成一次有回执的真实调用。教程提供 Minis 命令行和 ChatGPT 工作模式两条路径。
+
 ## 安装和试用
 
 下载本仓库，将整个 `skills/gpt-orchestrator` 目录导入支持 SKILL.md 的宿主。使用 Codex 时可将该目录放入项目的 `.agents/skills/`。宿主还需要至少一个已授权、能提交任务并回读结果的执行端。Minis 用户可以沿用自己已有的模型或桥接；使用兼容 API 时在宿主侧配置服务地址、模型和密钥。
