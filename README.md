@@ -60,4 +60,4 @@
 
 ## 图片与完整视频
 
-在工作模式附上原图或视频，说“派给 Gemini”。主控通过已登录的 Gemini 网页上传原件、核对视频时长，并跟进同一会话至验收。首次使用按[媒体上传步骤](skills/gpt-orchestrator/GEMINI.md#图片与完整视频怎样派给-gemini)检查附件和浏览器权限。
+在工作模式附上原图或视频，说“派给 Gemini”。主控通过同一 Antigravity 桥接项目交付原件，按任务编号回收并核对附件摘要与分析结果。首次部署参照[附件使用步骤](skills/gpt-orchestrator/GEMINI.md#图片与完整视频怎样派给-gemini)。
